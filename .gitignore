@@ -1,0 +1,11 @@
+# Godot 4
+.godot/
+*.translation
+
+# Export outputs and credentials
+export_credentials.cfg
+*.apk
+*.aab
+*.idsig
+/android/
+/build/
